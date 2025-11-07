@@ -1,0 +1,29 @@
+### General
+# MMLU
+custom|mmlu_cloze|0
+# MMLU Pro
+custom|mmlu_pro_cloze|0
+### Knowledge
+# BBH
+custom|bbh|3
+# ARC
+custom|arc|0
+# HellaSwag
+custom|hellaswag|0
+# PIQA
+custom|piqa|0
+# SCIQ
+custom|sciq|0
+# CommonsenseQA
+custom|commonsense_qa|0
+# WinoGrande
+custom|winogrande|0
+# OpenBookQA
+custom|openbookqa|0
+# TruthfulQA
+custom|truthfulqa|0
+# TriviaQA
+custom|triviaqa|0
+### Math
+# GSM8K
+custom|gsm8k|5
